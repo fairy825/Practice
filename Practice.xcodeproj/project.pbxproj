@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2B044CBA2D2BDD4900A140B6 /* DDTestTransformViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B044CB92D2BDD4900A140B6 /* DDTestTransformViewController.m */; };
+		2B07F65F2B0EE5BB00DFF48D /* DDTestLayoutViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B07F65E2B0EE5BB00DFF48D /* DDTestLayoutViewController.m */; };
+		2B171BB12C57455500D4A9DB /* DDTestAutoLayoutViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B171BB02C57455500D4A9DB /* DDTestAutoLayoutViewController.m */; };
+		2B1A29E52B5533CE0084A7EC /* DDTestScrollViewOffsetController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B1A29E42B5533CE0084A7EC /* DDTestScrollViewOffsetController.m */; };
+		2B2891712B1AEFE000933585 /* DDTestGestureViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B2891702B1AEFE000933585 /* DDTestGestureViewController.m */; };
 		2B4BDAEE28D70FBC007A7144 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDAED28D70FBC007A7144 /* AppDelegate.m */; };
 		2B4BDAF128D70FBC007A7144 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDAF028D70FBC007A7144 /* SceneDelegate.m */; };
 		2B4BDAF428D70FBC007A7144 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDAF328D70FBC007A7144 /* ViewController.m */; };
@@ -17,6 +22,17 @@
 		2B4BDB0928D70FBE007A7144 /* PracticeTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDB0828D70FBE007A7144 /* PracticeTests.m */; };
 		2B4BDB1328D70FBE007A7144 /* PracticeUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDB1228D70FBE007A7144 /* PracticeUITests.m */; };
 		2B4BDB1528D70FBE007A7144 /* PracticeUITestsLaunchTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDB1428D70FBE007A7144 /* PracticeUITestsLaunchTests.m */; };
+		2B4BDB2328D70FDF007A7144 /* TestView.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDB2228D70FDF007A7144 /* TestView.m */; };
+		2B4BDB2628D71A39007A7144 /* IntrinsicView.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B4BDB2528D71A39007A7144 /* IntrinsicView.m */; };
+		2B6CFB7A2B6B862900C25192 /* DDTestTaggedPointerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B6CFB792B6B862900C25192 /* DDTestTaggedPointerViewController.m */; };
+		2B9625852BD604030073E28A /* DDTestClickViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2B9625842BD604030073E28A /* DDTestClickViewController.m */; };
+		2BACCCD72D422ADD00BB4CBF /* DDTestTimeCalibratorViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BACCCD62D422ADD00BB4CBF /* DDTestTimeCalibratorViewController.m */; };
+		2BB60BA52CE5FCA400AE92E4 /* DDTestAnimationViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BB60BA42CE5FCA400AE92E4 /* DDTestAnimationViewController.m */; };
+		2BD8CEBF2C5C85D2003C6E27 /* UICheckMarkGestureRecognizer.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BD8CEBE2C5C85D2003C6E27 /* UICheckMarkGestureRecognizer.m */; };
+		2BF5C66C2AFC9FC000D9B52B /* DDTestColorViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2BF5C66B2AFC9FC000D9B52B /* DDTestColorViewController.m */; };
+		A0B42DD03153FE7A4BE80865 /* Pods_PracticeTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 905386E16998BC236DF05833 /* Pods_PracticeTests.framework */; };
+		FBE39243AA5F071D21ACC5BD /* Pods_Practice.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DB007A390065072AE7307F69 /* Pods_Practice.framework */; };
+		FF287464F8C45365412B5D6A /* Pods_Practice_PracticeUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 10098CC87E8EBEC1C7C73F8D /* Pods_Practice_PracticeUITests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,6 +53,18 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		10098CC87E8EBEC1C7C73F8D /* Pods_Practice_PracticeUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Practice_PracticeUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		14386008253C5D647B4112D1 /* Pods-PracticeTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PracticeTests.release.xcconfig"; path = "Target Support Files/Pods-PracticeTests/Pods-PracticeTests.release.xcconfig"; sourceTree = "<group>"; };
+		2B044CB82D2BDD4900A140B6 /* DDTestTransformViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestTransformViewController.h; sourceTree = "<group>"; };
+		2B044CB92D2BDD4900A140B6 /* DDTestTransformViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestTransformViewController.m; sourceTree = "<group>"; };
+		2B07F65D2B0EE5BB00DFF48D /* DDTestLayoutViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestLayoutViewController.h; sourceTree = "<group>"; };
+		2B07F65E2B0EE5BB00DFF48D /* DDTestLayoutViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestLayoutViewController.m; sourceTree = "<group>"; };
+		2B171BAF2C57455500D4A9DB /* DDTestAutoLayoutViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestAutoLayoutViewController.h; sourceTree = "<group>"; };
+		2B171BB02C57455500D4A9DB /* DDTestAutoLayoutViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestAutoLayoutViewController.m; sourceTree = "<group>"; };
+		2B1A29E32B5533CE0084A7EC /* DDTestScrollViewOffsetController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestScrollViewOffsetController.h; sourceTree = "<group>"; };
+		2B1A29E42B5533CE0084A7EC /* DDTestScrollViewOffsetController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestScrollViewOffsetController.m; sourceTree = "<group>"; };
+		2B28916F2B1AEFE000933585 /* DDTestGestureViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestGestureViewController.h; sourceTree = "<group>"; };
+		2B2891702B1AEFE000933585 /* DDTestGestureViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestGestureViewController.m; sourceTree = "<group>"; };
 		2B4BDAE928D70FBC007A7144 /* Practice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Practice.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B4BDAEC28D70FBC007A7144 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		2B4BDAED28D70FBC007A7144 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -54,6 +82,30 @@
 		2B4BDB0E28D70FBE007A7144 /* PracticeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PracticeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2B4BDB1228D70FBE007A7144 /* PracticeUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PracticeUITests.m; sourceTree = "<group>"; };
 		2B4BDB1428D70FBE007A7144 /* PracticeUITestsLaunchTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PracticeUITestsLaunchTests.m; sourceTree = "<group>"; };
+		2B4BDB2128D70FDF007A7144 /* TestView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TestView.h; sourceTree = "<group>"; };
+		2B4BDB2228D70FDF007A7144 /* TestView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TestView.m; sourceTree = "<group>"; };
+		2B4BDB2428D71A39007A7144 /* IntrinsicView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IntrinsicView.h; sourceTree = "<group>"; };
+		2B4BDB2528D71A39007A7144 /* IntrinsicView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = IntrinsicView.m; sourceTree = "<group>"; };
+		2B6CFB782B6B862900C25192 /* DDTestTaggedPointerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestTaggedPointerViewController.h; sourceTree = "<group>"; };
+		2B6CFB792B6B862900C25192 /* DDTestTaggedPointerViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestTaggedPointerViewController.m; sourceTree = "<group>"; };
+		2B9625832BD604030073E28A /* DDTestClickViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestClickViewController.h; sourceTree = "<group>"; };
+		2B9625842BD604030073E28A /* DDTestClickViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestClickViewController.m; sourceTree = "<group>"; };
+		2BACCCD02D42298600BB4CBF /* DDTestTimeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestTimeViewController.h; sourceTree = "<group>"; };
+		2BACCCD52D422ADD00BB4CBF /* DDTestTimeCalibratorViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestTimeCalibratorViewController.h; sourceTree = "<group>"; };
+		2BACCCD62D422ADD00BB4CBF /* DDTestTimeCalibratorViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestTimeCalibratorViewController.m; sourceTree = "<group>"; };
+		2BB60BA32CE5FCA400AE92E4 /* DDTestAnimationViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestAnimationViewController.h; sourceTree = "<group>"; };
+		2BB60BA42CE5FCA400AE92E4 /* DDTestAnimationViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestAnimationViewController.m; sourceTree = "<group>"; };
+		2BD8CEBD2C5C85D2003C6E27 /* UICheckMarkGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UICheckMarkGestureRecognizer.h; sourceTree = "<group>"; };
+		2BD8CEBE2C5C85D2003C6E27 /* UICheckMarkGestureRecognizer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = UICheckMarkGestureRecognizer.m; sourceTree = "<group>"; };
+		2BF5C66A2AFC9FC000D9B52B /* DDTestColorViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DDTestColorViewController.h; sourceTree = "<group>"; };
+		2BF5C66B2AFC9FC000D9B52B /* DDTestColorViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DDTestColorViewController.m; sourceTree = "<group>"; };
+		34443B70FAD4CD84F3A54788 /* Pods-Practice-PracticeUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Practice-PracticeUITests.release.xcconfig"; path = "Target Support Files/Pods-Practice-PracticeUITests/Pods-Practice-PracticeUITests.release.xcconfig"; sourceTree = "<group>"; };
+		4D0F0EB23020B0C89F094684 /* Pods-Practice-PracticeUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Practice-PracticeUITests.debug.xcconfig"; path = "Target Support Files/Pods-Practice-PracticeUITests/Pods-Practice-PracticeUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		590F795F8A52F4B5F3CE1E8C /* Pods-Practice.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Practice.debug.xcconfig"; path = "Target Support Files/Pods-Practice/Pods-Practice.debug.xcconfig"; sourceTree = "<group>"; };
+		905386E16998BC236DF05833 /* Pods_PracticeTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PracticeTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		92433454A762D9E82825E0CA /* Pods-Practice.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Practice.release.xcconfig"; path = "Target Support Files/Pods-Practice/Pods-Practice.release.xcconfig"; sourceTree = "<group>"; };
+		A385050386864EF9073CDD5F /* Pods-PracticeTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PracticeTests.debug.xcconfig"; path = "Target Support Files/Pods-PracticeTests/Pods-PracticeTests.debug.xcconfig"; sourceTree = "<group>"; };
+		DB007A390065072AE7307F69 /* Pods_Practice.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Practice.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -61,6 +113,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FBE39243AA5F071D21ACC5BD /* Pods_Practice.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -68,6 +121,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A0B42DD03153FE7A4BE80865 /* Pods_PracticeTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,12 +129,36 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FF287464F8C45365412B5D6A /* Pods_Practice_PracticeUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1C4DEE2A1EEA49F504F7127C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DB007A390065072AE7307F69 /* Pods_Practice.framework */,
+				10098CC87E8EBEC1C7C73F8D /* Pods_Practice_PracticeUITests.framework */,
+				905386E16998BC236DF05833 /* Pods_PracticeTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		1D3061B9923AC9D39D5E7877 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				590F795F8A52F4B5F3CE1E8C /* Pods-Practice.debug.xcconfig */,
+				92433454A762D9E82825E0CA /* Pods-Practice.release.xcconfig */,
+				4D0F0EB23020B0C89F094684 /* Pods-Practice-PracticeUITests.debug.xcconfig */,
+				34443B70FAD4CD84F3A54788 /* Pods-Practice-PracticeUITests.release.xcconfig */,
+				A385050386864EF9073CDD5F /* Pods-PracticeTests.debug.xcconfig */,
+				14386008253C5D647B4112D1 /* Pods-PracticeTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		2B4BDAE028D70FBC007A7144 = {
 			isa = PBXGroup;
 			children = (
@@ -88,6 +166,8 @@
 				2B4BDB0728D70FBE007A7144 /* PracticeTests */,
 				2B4BDB1128D70FBE007A7144 /* PracticeUITests */,
 				2B4BDAEA28D70FBC007A7144 /* Products */,
+				1D3061B9923AC9D39D5E7877 /* Pods */,
+				1C4DEE2A1EEA49F504F7127C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -115,6 +195,33 @@
 				2B4BDAFA28D70FBD007A7144 /* LaunchScreen.storyboard */,
 				2B4BDAFD28D70FBD007A7144 /* Info.plist */,
 				2B4BDAFE28D70FBD007A7144 /* main.m */,
+				2B4BDB2128D70FDF007A7144 /* TestView.h */,
+				2B4BDB2228D70FDF007A7144 /* TestView.m */,
+				2B4BDB2428D71A39007A7144 /* IntrinsicView.h */,
+				2B4BDB2528D71A39007A7144 /* IntrinsicView.m */,
+				2BF5C66A2AFC9FC000D9B52B /* DDTestColorViewController.h */,
+				2BF5C66B2AFC9FC000D9B52B /* DDTestColorViewController.m */,
+				2B07F65D2B0EE5BB00DFF48D /* DDTestLayoutViewController.h */,
+				2B07F65E2B0EE5BB00DFF48D /* DDTestLayoutViewController.m */,
+				2B28916F2B1AEFE000933585 /* DDTestGestureViewController.h */,
+				2B2891702B1AEFE000933585 /* DDTestGestureViewController.m */,
+				2B1A29E32B5533CE0084A7EC /* DDTestScrollViewOffsetController.h */,
+				2B1A29E42B5533CE0084A7EC /* DDTestScrollViewOffsetController.m */,
+				2B6CFB782B6B862900C25192 /* DDTestTaggedPointerViewController.h */,
+				2B6CFB792B6B862900C25192 /* DDTestTaggedPointerViewController.m */,
+				2B9625832BD604030073E28A /* DDTestClickViewController.h */,
+				2B9625842BD604030073E28A /* DDTestClickViewController.m */,
+				2B171BAF2C57455500D4A9DB /* DDTestAutoLayoutViewController.h */,
+				2B171BB02C57455500D4A9DB /* DDTestAutoLayoutViewController.m */,
+				2BD8CEBD2C5C85D2003C6E27 /* UICheckMarkGestureRecognizer.h */,
+				2BD8CEBE2C5C85D2003C6E27 /* UICheckMarkGestureRecognizer.m */,
+				2BB60BA32CE5FCA400AE92E4 /* DDTestAnimationViewController.h */,
+				2BB60BA42CE5FCA400AE92E4 /* DDTestAnimationViewController.m */,
+				2B044CB82D2BDD4900A140B6 /* DDTestTransformViewController.h */,
+				2B044CB92D2BDD4900A140B6 /* DDTestTransformViewController.m */,
+				2BACCCD02D42298600BB4CBF /* DDTestTimeViewController.h */,
+				2BACCCD52D422ADD00BB4CBF /* DDTestTimeCalibratorViewController.h */,
+				2BACCCD62D422ADD00BB4CBF /* DDTestTimeCalibratorViewController.m */,
 			);
 			path = Practice;
 			sourceTree = "<group>";
@@ -143,9 +250,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2B4BDB1828D70FBE007A7144 /* Build configuration list for PBXNativeTarget "Practice" */;
 			buildPhases = (
+				C9E8F616F304A43F3FEC31B4 /* [CP] Check Pods Manifest.lock */,
 				2B4BDAE528D70FBC007A7144 /* Sources */,
 				2B4BDAE628D70FBC007A7144 /* Frameworks */,
 				2B4BDAE728D70FBC007A7144 /* Resources */,
+				F034C806F899362E20432B69 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -160,6 +269,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2B4BDB1B28D70FBE007A7144 /* Build configuration list for PBXNativeTarget "PracticeTests" */;
 			buildPhases = (
+				7044AECEAAD06E87238AC451 /* [CP] Check Pods Manifest.lock */,
 				2B4BDB0028D70FBE007A7144 /* Sources */,
 				2B4BDB0128D70FBE007A7144 /* Frameworks */,
 				2B4BDB0228D70FBE007A7144 /* Resources */,
@@ -178,9 +288,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2B4BDB1E28D70FBE007A7144 /* Build configuration list for PBXNativeTarget "PracticeUITests" */;
 			buildPhases = (
+				7A78DE039C2DD7656EBA15C1 /* [CP] Check Pods Manifest.lock */,
 				2B4BDB0A28D70FBE007A7144 /* Sources */,
 				2B4BDB0B28D70FBE007A7144 /* Frameworks */,
 				2B4BDB0C28D70FBE007A7144 /* Resources */,
+				1D1F1226A1629040FD3B8F35 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -261,15 +373,131 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		1D1F1226A1629040FD3B8F35 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Practice-PracticeUITests/Pods-Practice-PracticeUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Practice-PracticeUITests/Pods-Practice-PracticeUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Practice-PracticeUITests/Pods-Practice-PracticeUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7044AECEAAD06E87238AC451 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PracticeTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7A78DE039C2DD7656EBA15C1 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Practice-PracticeUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C9E8F616F304A43F3FEC31B4 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Practice-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F034C806F899362E20432B69 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Practice/Pods-Practice-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Practice/Pods-Practice-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Practice/Pods-Practice-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		2B4BDAE528D70FBC007A7144 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				2B4BDAF428D70FBC007A7144 /* ViewController.m in Sources */,
+				2B171BB12C57455500D4A9DB /* DDTestAutoLayoutViewController.m in Sources */,
+				2B2891712B1AEFE000933585 /* DDTestGestureViewController.m in Sources */,
 				2B4BDAEE28D70FBC007A7144 /* AppDelegate.m in Sources */,
+				2B4BDB2328D70FDF007A7144 /* TestView.m in Sources */,
 				2B4BDAFF28D70FBD007A7144 /* main.m in Sources */,
+				2BACCCD72D422ADD00BB4CBF /* DDTestTimeCalibratorViewController.m in Sources */,
+				2B07F65F2B0EE5BB00DFF48D /* DDTestLayoutViewController.m in Sources */,
+				2BD8CEBF2C5C85D2003C6E27 /* UICheckMarkGestureRecognizer.m in Sources */,
+				2BF5C66C2AFC9FC000D9B52B /* DDTestColorViewController.m in Sources */,
+				2BB60BA52CE5FCA400AE92E4 /* DDTestAnimationViewController.m in Sources */,
+				2B6CFB7A2B6B862900C25192 /* DDTestTaggedPointerViewController.m in Sources */,
+				2B4BDB2628D71A39007A7144 /* IntrinsicView.m in Sources */,
+				2B1A29E52B5533CE0084A7EC /* DDTestScrollViewOffsetController.m in Sources */,
+				2B044CBA2D2BDD4900A140B6 /* DDTestTransformViewController.m in Sources */,
 				2B4BDAF128D70FBC007A7144 /* SceneDelegate.m in Sources */,
+				2B9625852BD604030073E28A /* DDTestClickViewController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -375,7 +603,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -427,7 +655,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -437,6 +665,7 @@
 		};
 		2B4BDB1928D70FBE007A7144 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 590F795F8A52F4B5F3CE1E8C /* Pods-Practice.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -450,6 +679,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -464,6 +694,7 @@
 		};
 		2B4BDB1A28D70FBE007A7144 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 92433454A762D9E82825E0CA /* Pods-Practice.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -477,6 +708,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -491,13 +723,14 @@
 		};
 		2B4BDB1C28D70FBE007A7144 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A385050386864EF9073CDD5F /* Pods-PracticeTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = HXG8K9SHGZ;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = mijika.PracticeTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -509,13 +742,14 @@
 		};
 		2B4BDB1D28D70FBE007A7144 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 14386008253C5D647B4112D1 /* Pods-PracticeTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = HXG8K9SHGZ;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = mijika.PracticeTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -527,11 +761,13 @@
 		};
 		2B4BDB1F28D70FBE007A7144 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4D0F0EB23020B0C89F094684 /* Pods-Practice-PracticeUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = HXG8K9SHGZ;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = mijika.PracticeUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -543,11 +779,13 @@
 		};
 		2B4BDB2028D70FBE007A7144 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 34443B70FAD4CD84F3A54788 /* Pods-Practice-PracticeUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = HXG8K9SHGZ;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = mijika.PracticeUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
