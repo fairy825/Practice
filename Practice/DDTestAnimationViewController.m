@@ -24,6 +24,12 @@
     [super setFrame:frame];
 }
 
+- (void)setAlpha:(CGFloat)alpha
+{
+    [super setAlpha:alpha];
+    NSLog(@"DDTestAnimationView setAlpha %f", alpha);
+}
+
 @end
 
 
@@ -290,7 +296,7 @@
 
 - (void)tryToEnableBeforeAnimation
 {
-    UIView *view = [[UIView alloc] initWithFrame:self.animationView.frame];
+    DDTestAnimationView *view = [[DDTestAnimationView alloc] initWithFrame:self.animationView.frame];
     view.backgroundColor = [UIColor greenColor];
     self.testView = view;
     [self.view addSubview:view];

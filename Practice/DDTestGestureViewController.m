@@ -50,7 +50,7 @@
 
 - (instancetype)touch_init
 {
-    NSLog(@"UITouch init");
+//    NSLog(@"UITouch init");
     return [self touch_init];
 }
 
